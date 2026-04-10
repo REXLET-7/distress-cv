@@ -1,0 +1,7 @@
+mediapipe
+scikit-learn
+joblib
+streamlit
+pandas
+opencv-contrib-python
+numpy==1.26.4

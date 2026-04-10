@@ -1,0 +1,7 @@
+{
+  "breathing": {"text": "I am having difficulty breathing.", "priority": "HIGH"},
+  "pain": {"text": "I am in severe pain.", "priority": "HIGH"},
+  "bleeding": {"text": "I am bleeding and need help.", "priority": "HIGH"},
+  "help": {"text": "I need immediate assistance.", "priority": "MEDIUM"},
+  "safe": {"text": "I am stable now.", "priority": "LOW"}
+}
